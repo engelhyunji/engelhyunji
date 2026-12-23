@@ -14,7 +14,7 @@
 
 ## 🎓 Education
 
-- **Master's in Artificial Intelligence** — 인공지능학 석사
+- **Master's in Artificial Intelligence** — 인공지능 석사
 - **Computer Engineering** — 컴퓨터공학 전공
 
 <br>
