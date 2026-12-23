@@ -1,57 +1,66 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD1DC,50:F8B7D1,100:DCC6F7&height=185&section=header&text=Hyunji Kang&fontSize=54&fontColor=40233F&fontAlignY=35" width="100%" alt="Hyunji Kang">
+  <img src="https://capsule-render.vercel.app/api?type=waving&text=github,engelhyunji&color=C94F7C&fontColor=FFFFFF&height=180&fontSize=45&fontAlignY=30&animation=fadeIn" alt="header" />
 </p>
-<p align="center">
-<strong>AI Researcher & Developer</strong><br>
-Artificial Intelligence Major
+
+## 🔨 Tech Stack
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
 </p>
-<p align="center">
-<a href="#research">Research</a>   ♡  
-<a href="#selected-projects">Projects</a>   ♡  
-<a href="#tech-stack">Tech Stack</a>
+
+### 🎨 Frontend
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux">
+  <img src="https://img.shields.io/badge/React_Query-D92D45?style=for-the-badge&logo=reactquery&logoColor=white" alt="React Query">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/Styled_Components-B94F79?style=for-the-badge&logo=styledcomponents&logoColor=white" alt="Styled Components">
 </p>
-Research
-I study how language models rewrite search queries and what gets lost when they do. My work focuses on retrieval-augmented generation (RAG) for Korean policy documents.
-Structural Marker Loss in LLM-based Query Rewriting and Its Impact on RAG Performance for Korean Policy Documents
-The Transactions of the Korea Information Processing Society, 15(9), 810–821, 2026.
-Across 300 queries paired with their target clauses, rewriting significantly reduced Recall@1 while Recall@10 remained stable.
-Selected Projects
-Project
-What I built
-와르와르
-Pet profiles and map-based shop search for a dog owners’ community, built with React, TypeScript and Kakao Maps.
-Simple Store
-Sign-up, token-based login and a shopping cart view for a bakery marketplace.
-Todo List
-A task manager that uses Redux to keep the task list in sync with user actions.
-Tech Stack
-<h4 align="center">Languages</h4>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,py,java,js,ts&theme=dark" alt=""><br>
-<sub>C++   /   Python   /   Java   /   JavaScript   /   TypeScript</sub>
+
+### ⚙️ Backend
+
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-438A24?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Node.js-287A32?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
 </p>
-<h4 align="center">Backend & Database</h4>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=spring,nodejs,mysql&theme=dark" alt=""><br>
-<sub>Spring Boot   /   Node.js   /   MySQL   /   Oracle</sub>
+
+### 🗄️ Database
+
+<p>
+  <img src="https://img.shields.io/badge/Oracle-C74634?style=for-the-badge" alt="Oracle">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 </p>
-<h4 align="center">Frontend</h4>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,redux,html,css,bootstrap,styledcomponents&theme=dark" alt=""><br>
-<sub>React   /   Redux   /   React Query   /   HTML5   /   CSS   /   Bootstrap   /   Styled Components</sub>
+
+### ☁️ Infrastructure & Cloud
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" alt="Apache Tomcat">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS">
 </p>
-<h4 align="center">Infrastructure & Cloud</h4>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=linux,aws&theme=dark" alt=""><br>
-<sub>Linux   /   AWS   /   Apache Tomcat</sub>
+
+### 📦 Build Tools & Package Managers
+
+<p>
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle">
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm">
+  <img src="https://img.shields.io/badge/Yarn-21759B?style=for-the-badge&logo=yarn&logoColor=white" alt="Yarn">
+  <img src="https://img.shields.io/badge/Vite-554BD8?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
 </p>
-<h4 align="center">Build & Development Tools</h4>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=vite,gradle,npm,yarn,github,androidstudio,notion&theme=dark" alt=""><br>
-<sub>Vite   /   Gradle   /   npm   /   Yarn   /   GitHub   /   Android Studio   /   Notion</sub>
+
+### 🛠️ Development & Collaboration Tools
+
+<p>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black" alt="Android Studio">
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion">
 </p>
-<p align="center">
-<a href="https://github.com/engelhyunji?tab=repositories">All repositories</a>   ♡  
-<a href="https://github.com/engelhyunji?tab=overview">GitHub activity</a>
-</p>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD1DC,50:F8B7D1,100:DCC6F7&height=85&section=footer" width="100%" alt="">
